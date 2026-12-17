@@ -1,0 +1,9 @@
+# Generated build artifacts (materialized deterministically by scripts/generate.py)
+build/
+.lake/
+*.olean
+*.ilean
+*.trace
+__pycache__/
+*.pyc
+.pytest_cache/

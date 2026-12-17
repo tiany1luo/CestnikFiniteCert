@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: >-
+  Maintained and released by tiany1luo (v0.1.0). The formal Lean 4 certificate,
+  generators, and documentation were developed with substantial multi-AI assistance
+  (see AI_DISCLOSURE.md); cite as a software/formal-verification artifact release
+  rather than implying traditional single-author human proofs or peer review.
+title: "Finite Certification of Cestnik's Nested Recurrence"
+version: "0.1.0"
+date-released: "2026-12-17"
+license: "Apache-2.0"
+repository-code: "https://github.com/tiany1luo/CestnikFiniteCert"
+authors:
+  - name: "tiany1luo"
+abstract: >-
+  Self-contained, zero-Mathlib Lean 4.37.0-rc2 formal certificate verifying that
+  Cestnik's nested recurrence a(0) = 0, a(n+1) = 1 + a(n - a(a(n))^2) is well-defined
+  for all n <= 366242872985157909402876744417033315273 (in particular for all n <= 10^37),
+  using a 3.8M-step packed seed certificate, a 5,475-block 2^-256 piecewise-linear
+  envelope proof, and a 9-anchor P7-II tail continuation.
+keywords:
+  - lean4
+  - formal verification
+  - nested recurrence
+  - hoffstadter recurrence
+  - experimental mathematics
+  - computer-assisted proof

@@ -1,0 +1,222 @@
+[
+  {
+    "name": "F37GeomB2657_2785",
+    "originals": [
+      "F37GeomB2657_2689",
+      "F37GeomB2689_2721",
+      "F37GeomB2721_2753",
+      "F37GeomB2753_2785"
+    ],
+    "sha256": "d56e4bd9ae04e6502d22cd500507a4bc84f2be9c04081aad4d42893a6be30758"
+  },
+  {
+    "name": "F37GeomB2785_2913",
+    "originals": [
+      "F37GeomB2785_2817",
+      "F37GeomB2817_2849",
+      "F37GeomB2849_2881",
+      "F37GeomB2881_2913"
+    ],
+    "sha256": "2099e36ce7c9d724f569755a7160d3ccc907d1b9b19d960447f84bc9231f00c9"
+  },
+  {
+    "name": "F37GeomB2913_3041",
+    "originals": [
+      "F37GeomB2913_2945",
+      "F37GeomB2945_2977",
+      "F37GeomB2977_3009",
+      "F37GeomB3009_3041"
+    ],
+    "sha256": "8e0151754d7920a3881a2659128c10ed3429529c5c9aba9f122ddc5ca09e8325"
+  },
+  {
+    "name": "F37GeomB3041_3169",
+    "originals": [
+      "F37GeomB3041_3073",
+      "F37GeomB3073_3105",
+      "F37GeomB3105_3137",
+      "F37GeomB3137_3169"
+    ],
+    "sha256": "6f158f2bdb33de0902eb2c9826305247572dc787b0fc24ebffaa11cb829083aa"
+  },
+  {
+    "name": "F37GeomB3169_3297",
+    "originals": [
+      "F37GeomB3169_3201",
+      "F37GeomB3201_3233",
+      "F37GeomB3233_3265",
+      "F37GeomB3265_3297"
+    ],
+    "sha256": "f829caa092819d91f2b6eddb8581b04d514b08a64fe420369c99bbda511e2cbf"
+  },
+  {
+    "name": "F37GeomB3297_3425",
+    "originals": [
+      "F37GeomB3297_3329",
+      "F37GeomB3329_3361",
+      "F37GeomB3361_3393",
+      "F37GeomB3393_3425"
+    ],
+    "sha256": "c71539a42e56bafc7f4eaa5a2e20c466d9e0cb19bb83b8d410aa6b101eca2308"
+  },
+  {
+    "name": "F37GeomB3425_3553",
+    "originals": [
+      "F37GeomB3425_3457",
+      "F37GeomB3457_3489",
+      "F37GeomB3489_3521",
+      "F37GeomB3521_3553"
+    ],
+    "sha256": "dbc050cc969bd6a09610e8780915d823c0f3e0dfbd7e745f3d686bd6ea39e02c"
+  },
+  {
+    "name": "F37GeomB3553_3681",
+    "originals": [
+      "F37GeomB3553_3585",
+      "F37GeomB3585_3617",
+      "F37GeomB3617_3649",
+      "F37GeomB3649_3681"
+    ],
+    "sha256": "1a697b8b6efc7e4975bb565a25001e53461f879df53077c7ef3843e47802c60b"
+  },
+  {
+    "name": "F37GeomB3681_3809",
+    "originals": [
+      "F37GeomB3681_3713",
+      "F37GeomB3713_3745",
+      "F37GeomB3745_3777",
+      "F37GeomB3777_3809"
+    ],
+    "sha256": "e61a4d2eccc105f57e22e23c6aa8209343482b58e2bf147d6ac2907d466557ab"
+  },
+  {
+    "name": "F37GeomB3809_3937",
+    "originals": [
+      "F37GeomB3809_3841",
+      "F37GeomB3841_3873",
+      "F37GeomB3873_3905",
+      "F37GeomB3905_3937"
+    ],
+    "sha256": "600a7b97173b2456d5d54f9823f477cb4bf2212f462dab1e4e77e4db6a0a35f9"
+  },
+  {
+    "name": "F37GeomB3937_4065",
+    "originals": [
+      "F37GeomB3937_3969",
+      "F37GeomB3969_4001",
+      "F37GeomB4001_4033",
+      "F37GeomB4033_4065"
+    ],
+    "sha256": "d1bff4a74f054263d72c600cbf19b609ce9a94d8639dce12e67dd4ee1724f236"
+  },
+  {
+    "name": "F37GeomB4065_4193",
+    "originals": [
+      "F37GeomB4065_4097",
+      "F37GeomB4097_4129",
+      "F37GeomB4129_4161",
+      "F37GeomB4161_4193"
+    ],
+    "sha256": "31822bceb52124d37feabfe6a1036129bafad4ab8c16d3304f6d264000c1612d"
+  },
+  {
+    "name": "F37GeomB4193_4321",
+    "originals": [
+      "F37GeomB4193_4225",
+      "F37GeomB4225_4257",
+      "F37GeomB4257_4289",
+      "F37GeomB4289_4321"
+    ],
+    "sha256": "81a17cdaf77f91e7f55a000f148d287b32be0e5577e0a123bc2c1df6c9643105"
+  },
+  {
+    "name": "F37GeomB4321_4449",
+    "originals": [
+      "F37GeomB4321_4353",
+      "F37GeomB4353_4385",
+      "F37GeomB4385_4417",
+      "F37GeomB4417_4449"
+    ],
+    "sha256": "9882903276a0822524c8b068b47bf8bc24bcd609046f87b18b218df989d0f540"
+  },
+  {
+    "name": "F37GeomB4449_4577",
+    "originals": [
+      "F37GeomB4449_4481",
+      "F37GeomB4481_4513",
+      "F37GeomB4513_4545",
+      "F37GeomB4545_4577"
+    ],
+    "sha256": "8c8890b94829d1b0d776e95207a6001ede9ee71741b2bf9cd1836036214e99bf"
+  },
+  {
+    "name": "F37GeomB4577_4705",
+    "originals": [
+      "F37GeomB4577_4609",
+      "F37GeomB4609_4641",
+      "F37GeomB4641_4673",
+      "F37GeomB4673_4705"
+    ],
+    "sha256": "0e32c7e8761f4e6e946a1e6a4a1a904be3abc00e2dc7dccde2eaf4b9b679bbf1"
+  },
+  {
+    "name": "F37GeomB4705_4833",
+    "originals": [
+      "F37GeomB4705_4737",
+      "F37GeomB4737_4769",
+      "F37GeomB4769_4801",
+      "F37GeomB4801_4833"
+    ],
+    "sha256": "8783f247fcf06f70f74296df4695059cde7a4aef6d8242403830c4a9edd6673d"
+  },
+  {
+    "name": "F37GeomB4833_4961",
+    "originals": [
+      "F37GeomB4833_4865",
+      "F37GeomB4865_4897",
+      "F37GeomB4897_4929",
+      "F37GeomB4929_4961"
+    ],
+    "sha256": "aaf2642e11b78b4eb452cb8ce2ea6cdb5666faad8f4e7200f8e44c878537a912"
+  },
+  {
+    "name": "F37GeomB4961_5089",
+    "originals": [
+      "F37GeomB4961_4993",
+      "F37GeomB4993_5025",
+      "F37GeomB5025_5057",
+      "F37GeomB5057_5089"
+    ],
+    "sha256": "2ed0593acb4f7db7a2c376bf04de1feef7299fab17f3ae53f3212c7b19ce8b07"
+  },
+  {
+    "name": "F37GeomB5089_5217",
+    "originals": [
+      "F37GeomB5089_5121",
+      "F37GeomB5121_5153",
+      "F37GeomB5153_5185",
+      "F37GeomB5185_5217"
+    ],
+    "sha256": "576846317ae8e1b2ec3d0439b9703c529316ad904d885e133c10cba67389c85f"
+  },
+  {
+    "name": "F37GeomB5217_5345",
+    "originals": [
+      "F37GeomB5217_5249",
+      "F37GeomB5249_5281",
+      "F37GeomB5281_5313",
+      "F37GeomB5313_5345"
+    ],
+    "sha256": "434a80f41d09ca47f7f220ebd3619c3e189c219e803b0441adfd90c4baf8ae79"
+  },
+  {
+    "name": "F37GeomB5345_5473",
+    "originals": [
+      "F37GeomB5345_5377",
+      "F37GeomB5377_5409",
+      "F37GeomB5409_5441",
+      "F37GeomB5441_5473"
+    ],
+    "sha256": "a10aa8eaf2e079823a62976ecc6d39a115f4a73233b41bbedde975b7b38b295c"
+  }
+]

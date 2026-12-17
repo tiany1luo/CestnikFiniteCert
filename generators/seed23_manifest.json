@@ -1,0 +1,100 @@
+{
+  "manifest_version": "mr002-f23-seed-coverage/v1",
+  "preset": "f23-long-9e1fccd",
+  "baseline_commit": "9e1fccd353a9989074925a9b2c80d4f9099ff311",
+  "master_module": "Seed23",
+  "master_seed_symbol": "Seed23.seed",
+  "master_first_symbol": "Seed23.fstA",
+  "master_last_symbol": "Seed23.lastA",
+  "seed_end": 100000,
+  "seed_count": 100001,
+  "seed_sha256_le32": "0fa3f3aeddd99c740fb6d0c5c0e4fd1fc3eb418cca4061997242b505ecb0e985",
+  "max_seed_val": 395,
+  "word_bits": 16,
+  "leaf_exp": 7,
+  "tree_height": 17,
+  "visit_header": {
+    "verified": true,
+    "module": "Seed23VisitHeader",
+    "symbol": "Seed23.HeaderParts.masterVisitHeader"
+  },
+  "seed_init": {
+    "verified": true,
+    "module": "Seed23",
+    "symbol": "Seed23.initOK"
+  },
+  "covered_steps": [
+    {
+      "lo": 65504,
+      "hi": 65568,
+      "module": "Seed23Seam65536",
+      "symbol": "Seed23.Seam65536.seamSteps",
+      "kind": "step_forall"
+    },
+    {
+      "lo": 65568,
+      "hi": 65824,
+      "module": "Seed23NewSlabs",
+      "symbol": "Seed23.NewSlabs.checkedSteps",
+      "kind": "step_forall"
+    },
+    {
+      "lo": 65824,
+      "hi": 65888,
+      "module": "FastSeedBench64",
+      "symbol": "FastSeedBench64.steps",
+      "kind": "step_forall"
+    },
+    {
+      "lo": 65888,
+      "hi": 66144,
+      "module": "FastSeedBench256",
+      "symbol": "FastSeedBench256.steps",
+      "kind": "step_forall"
+    },
+    {
+      "lo": 99996,
+      "hi": 100000,
+      "module": "Seed23",
+      "symbol": "Seed23.seam",
+      "kind": "step_forall"
+    }
+  ],
+  "covered_visits": [
+    {
+      "lo": 65504,
+      "hi": 65569,
+      "module": "Seed23Seam65536",
+      "symbol": "Seed23.Seam65536.seamVisits",
+      "kind": "visit_ok"
+    },
+    {
+      "lo": 65569,
+      "hi": 65825,
+      "module": "Seed23NewSlabs",
+      "symbol": "Seed23.NewSlabs.checkedVisits",
+      "kind": "visit_ok"
+    },
+    {
+      "lo": 65825,
+      "hi": 65889,
+      "module": "FastSeedBench64",
+      "symbol": "FastSeedBench64.visits",
+      "kind": "visit_ok"
+    },
+    {
+      "lo": 65889,
+      "hi": 66145,
+      "module": "FastSeedBench256",
+      "symbol": "FastSeedBench256.visits",
+      "kind": "visit_ok"
+    },
+    {
+      "lo": 99996,
+      "hi": 100001,
+      "module": "Seed23",
+      "symbol": "Seed23.tailV",
+      "kind": "visit_ok"
+    }
+  ]
+}

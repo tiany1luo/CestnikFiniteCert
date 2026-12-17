@@ -1,0 +1,11 @@
+name = "CestnikFiniteCert"
+defaultTargets = ["CestnikFiniteCert"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "CestnikFiniteCert"
+srcDir = "build/src"
+roots = ["F37CloseAudit"]

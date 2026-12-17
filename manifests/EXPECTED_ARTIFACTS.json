@@ -1,0 +1,38 @@
+{
+  "schema": "cestnik-release-expected-artifacts/v1",
+  "toolchain": "leanprover/lean4:v4.37.0-rc2",
+  "lake_package": "CestnikFiniteCert",
+  "root_module": "F37CloseAudit",
+  "module_counts": {
+    "total": 1225,
+    "static": 52,
+    "generated": 1173
+  },
+  "data_artifacts": {
+    "cand47_json": {
+      "relpath": "build/data/cand47_S3.8M_9of9.json",
+      "bytes": 1123738,
+      "sha256": "649defe22336d6689302a0df690f7c95b943d3153c75d2c82c7c7c05f6c48a49"
+    }
+  },
+  "theorems": [
+    {
+      "name": "F37CloseAudit.throughTen37",
+      "statement": "∀ n : Nat, n ≤ (10 : Nat)^37 → ∃ v, Mr002FormalF1.OptionMirror.a n = some v",
+      "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+      "forbidden_axioms": ["sorryAx", "Lean.ofReduceBool", "Lean.trustCompiler"]
+    },
+    {
+      "name": "F37CloseAudit.throughFixedEndpoint",
+      "statement": "∀ n : Nat, n ≤ 366242872985157909402876744417033315273 → ∃ v, Mr002FormalF1.OptionMirror.a n = some v",
+      "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+      "forbidden_axioms": ["sorryAx", "Lean.ofReduceBool", "Lean.trustCompiler"]
+    }
+  ],
+  "verification_limits": {
+    "jobs": 1,
+    "stack_kib": 32768,
+    "per_module_timeout_sec": 89,
+    "per_module_memory_mib": 4096
+  }
+}
